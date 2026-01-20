@@ -1,0 +1,7 @@
+{
+  "name": "Sihati Health Platform",
+  "description": "A comprehensive bilingual healthtech platform for medication delivery and lab services in Algeria.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}

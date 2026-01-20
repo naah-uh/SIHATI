@@ -1,11 +1,40 @@
-<div align="center">
+# Sihati Health Platform
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+A comprehensive bilingual (Arabic/French) healthtech platform for medication delivery and lab services in Algeria.
 
-  <h1>Built with AI Studio</h2>
+## Prerequisites
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- Node.js (version 16 or higher)
+- npm (Node Package Manager)
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Setup & Launch
 
-</div>
+1.  **Install Dependencies**
+    Open your terminal in the project folder and run:
+    ```bash
+    npm install
+    ```
+
+2.  **Run Development Server**
+    Start the local server:
+    ```bash
+    npm run dev
+    ```
+    
+    The application will automatically open in your browser at `http://localhost:3000`.
+
+## Features
+
+- **Bilingual Support**: Toggle between French (LTR) and Arabic (RTL).
+- **Geolocation**: Find nearby pharmacies (Mock/Browser API).
+- **Cart & Checkout**: Prescription upload simulation and order summary.
+- **Order Tracking**: Real-time status updates.
+- **Lab Services**: Request home sampling or report delivery.
+
+## Tech Stack
+
+- React 18 + TypeScript
+- Tailwind CSS (via CDN for rapid prototyping)
+- Vite (Build tool)
+- React Router DOM
+- Lucide React (Icons)
